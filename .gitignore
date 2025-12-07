@@ -1,0 +1,38 @@
+# Data directories
+ViT/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.vcv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model checkpoints and outputs
+*.pth
+*.pt
+*.pkl
+*.h5
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
